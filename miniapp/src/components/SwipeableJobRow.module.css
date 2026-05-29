@@ -1,0 +1,65 @@
+.item {
+  list-style: none;
+  overflow: hidden;
+  margin-bottom: var(--space-sm);
+}
+
+.track {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.deleteBtn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 80px;
+  border: none;
+  background: var(--ig-error);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deleteBtn:disabled {
+  opacity: 0.75;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  touch-action: pan-y;
+  cursor: pointer;
+}
+
+.jobCard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  background: var(--ig-surface);
+  border: 1px solid var(--ig-border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--ig-shadow-card);
+}
+
+.handle {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--ig-text);
+}
+
+.match {
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--ig-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

@@ -1,0 +1,32 @@
+.section {
+  background: var(--ig-surface);
+  border: 1px solid var(--ig-border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--ig-shadow-card);
+  margin-bottom: var(--space-lg);
+}
+
+.section:last-of-type {
+  margin-bottom: var(--space-xl);
+}
+
+.phaseTitle {
+  margin: 0 0 var(--space-lg);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ig-text);
+}
+
+.footer {
+  position: sticky;
+  bottom: calc(var(--nav-height) + var(--safe-bottom) + var(--space-md));
+  padding-top: var(--space-md);
+  z-index: 2;
+}
+
+.footerLink {
+  display: block;
+  text-decoration: none;
+}

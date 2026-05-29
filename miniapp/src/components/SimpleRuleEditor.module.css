@@ -1,0 +1,147 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.section {
+  background: var(--ig-surface);
+  border: 1px solid var(--ig-border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--ig-shadow-card);
+}
+
+.sectionTitle {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ig-text);
+  letter-spacing: -0.02em;
+}
+
+.field {
+  margin-bottom: var(--space-lg);
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ig-text);
+  margin-bottom: 4px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  background: #fff;
+  border: 2px solid var(--ig-border);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #c13584;
+}
+
+.checkRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: var(--space-md);
+  padding: 12px;
+  background: var(--ig-bg-subtle);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  color: var(--ig-text);
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.checkRow input {
+  margin-top: 3px;
+  width: 18px;
+  height: 18px;
+  accent-color: #e1306c;
+  flex-shrink: 0;
+}
+
+.presets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: var(--space-lg);
+}
+
+.preset {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 14px 8px;
+  background: var(--ig-bg-subtle);
+  border: 2px solid var(--ig-border-light);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  color: var(--ig-text-secondary);
+  font-family: inherit;
+}
+
+.preset strong {
+  font-size: 14px;
+  color: var(--ig-text);
+}
+
+.preset span {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.presetActive {
+  border-color: #c13584;
+  background: var(--ig-gradient-soft);
+}
+
+.presetActive strong {
+  background: var(--ig-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.thresholdRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.range {
+  flex: 1;
+  accent-color: #c13584;
+}
+
+.thresholdValue {
+  font-size: 20px;
+  font-weight: 700;
+  min-width: 40px;
+  text-align: right;
+  background: var(--ig-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.reset {
+  align-self: center;
+  border: none;
+  background: none;
+  color: var(--ig-blue);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 12px;
+}

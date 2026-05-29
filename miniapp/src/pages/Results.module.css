@@ -1,0 +1,122 @@
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-sm) 0 var(--space-md);
+}
+
+.eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ig-text-tertiary);
+  margin-bottom: 4px;
+}
+
+.header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+
+.count {
+  font-size: 13px;
+  color: var(--ig-text-secondary);
+  margin: 0 0 var(--space-md);
+  padding: 8px 12px;
+  background: var(--ig-surface);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--ig-border-light);
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-lg);
+  background: var(--ig-surface);
+  border: 1px solid var(--ig-border-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.muted {
+  text-align: center;
+  color: var(--ig-text-secondary);
+  font-size: 14px;
+  padding: var(--space-xl);
+}
+
+.section {
+  margin-bottom: var(--space-lg);
+}
+
+.sectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: var(--space-sm);
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ig-text-secondary);
+  margin: 0 0 var(--space-sm);
+}
+
+.sectionHead .sectionTitle {
+  margin-bottom: 0;
+}
+
+.collapseBtn {
+  flex-shrink: 0;
+  border: none;
+  background: none;
+  color: var(--ig-blue);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.expandBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  padding: 18px;
+  margin: var(--space-sm) 0 var(--space-lg);
+  background: var(--ig-surface);
+  border: 2px dashed var(--ig-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  box-shadow: var(--ig-shadow-xs);
+}
+
+.expandLabel {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ig-blue);
+}
+
+.expandHint {
+  font-size: 12px;
+  color: var(--ig-text-secondary);
+}
+
+.doneFooter {
+  position: sticky;
+  bottom: 0;
+  margin: var(--space-xl) calc(-1 * var(--page-pad)) 0;
+  padding: var(--space-lg) var(--page-pad) calc(var(--space-lg) + var(--safe-bottom));
+  background: linear-gradient(to top, var(--ig-bg-subtle) 75%, transparent);
+  border-top: 1px solid var(--ig-border-light);
+}

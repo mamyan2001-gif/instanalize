@@ -1,0 +1,78 @@
+.nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  justify-content: stretch;
+  gap: 4px;
+  padding: 6px 12px calc(8px + var(--safe-bottom));
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(24px) saturate(1.2);
+  border-top: 1px solid var(--ig-border-light);
+  box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.04);
+  z-index: 100;
+}
+
+.link {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 10px 4px 8px;
+  color: var(--ig-text-tertiary);
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: color 0.2s;
+}
+
+.link::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 32px;
+  height: 3px;
+  margin-left: -16px;
+  border-radius: 0 0 3px 3px;
+  background: var(--ig-gradient);
+  opacity: 0;
+  transform: scaleX(0.6);
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.active::before {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.active {
+  color: var(--ig-text);
+}
+
+.iconWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+}
+
+.iconWrap svg {
+  width: 22px;
+  height: 22px;
+}
+
+.active .iconWrap {
+  color: #c13584;
+}
+
+.label {
+  letter-spacing: 0.02em;
+}

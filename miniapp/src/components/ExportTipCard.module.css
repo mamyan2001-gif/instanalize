@@ -1,0 +1,30 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--ig-border-light);
+  background: linear-gradient(135deg, #fdf2f8, #fff);
+  box-shadow: var(--ig-shadow-card);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:active {
+  transform: scale(0.99);
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ig-text);
+}
+
+.arrow {
+  font-size: 18px;
+  font-weight: 600;
+  color: #c13584;
+}

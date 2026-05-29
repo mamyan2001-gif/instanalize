@@ -1,0 +1,118 @@
+.card {
+  background: var(--ig-bg);
+  border: 1px solid var(--ig-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--ig-shadow);
+}
+
+.hero {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.ring {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+}
+
+.svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.track {
+  fill: none;
+  stroke: var(--ig-border);
+  stroke-width: 8;
+}
+
+.progress {
+  stroke: url(#grad);
+  stroke: #e1306c;
+}
+
+.percent {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  background: var(--ig-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.percent small {
+  font-size: 10px;
+  font-weight: 400;
+  color: var(--ig-text-secondary);
+  -webkit-text-fill-color: var(--ig-text-secondary);
+  margin-top: 2px;
+  letter-spacing: 0;
+}
+
+.stats {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.stats span {
+  font-size: 12px;
+  color: var(--ig-text-secondary);
+}
+
+.bars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.barRow {
+  display: grid;
+  grid-template-columns: 48px 1fr 36px;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.barLabel {
+  color: var(--ig-text-secondary);
+}
+
+.barTrack {
+  height: 6px;
+  background: var(--ig-border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  background: var(--ig-gradient);
+  border-radius: 3px;
+}
+
+.barCount {
+  text-align: right;
+  font-weight: 600;
+  color: var(--ig-text-secondary);
+}

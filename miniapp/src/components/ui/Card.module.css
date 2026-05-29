@@ -1,0 +1,33 @@
+.card {
+  background: var(--ig-surface);
+  border: 1px solid var(--ig-border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--ig-shadow-card);
+  padding: var(--space-lg);
+}
+
+.cardFlush {
+  padding: 0;
+  overflow: hidden;
+}
+
+.cardTitle {
+  margin: 0 0 var(--space-sm);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ig-text-secondary);
+}
+
+.cardBody {
+  font-size: 14px;
+  color: var(--ig-text);
+  line-height: 1.5;
+}
+
+.cardBodyOnly {
+  font-size: 14px;
+  color: var(--ig-text);
+  line-height: 1.5;
+}

@@ -1,0 +1,20 @@
+.logo {
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.03em;
+}
+
+.md {
+  font-size: 26px;
+}
+
+.lg {
+  font-size: 32px;
+}
+
+.logo span {
+  background: var(--ig-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
